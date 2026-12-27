@@ -1,0 +1,268 @@
+.ibf-wwb {
+  --ibf-ink: #111;
+  --ibf-text: #1a1a1a;
+  --ibf-muted: #3f3f3f;
+  --ibf-line: #dcdcdc;
+  --ibf-mobile-pad: 22px;
+  --ibf-head-offset: 120px;
+  color: var(--ibf-text);
+  font-family: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 19px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-align: left;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 48px 4vw 80px;
+}
+
+.ibf-wwb *,
+.ibf-wwb *::before,
+.ibf-wwb *::after {
+  box-sizing: border-box;
+}
+
+.ibf-wwb .ibf-layout { display: block; }
+.ibf-wwb .ibf-main { max-width: 720px; min-width: 0; }
+.ibf-wwb .ibf-side { display: none; }
+
+.ibf-wwb h1.ibf-title,
+.ibf-wwb h2.ibf-h2,
+.ibf-wwb h3.ibf-h3 {
+  font-family: Manrope, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-weight: 700;
+  color: var(--ibf-ink);
+  text-transform: none;
+  font-style: normal;
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+
+.ibf-wwb h1.ibf-title {
+  font-size: 46px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.ibf-wwb h1.ibf-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #c4a574;
+  margin: 1rem auto 4.25rem;
+}
+
+.ibf-wwb h2.ibf-h2 {
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin: 0 0 28px;
+}
+
+.ibf-wwb h3.ibf-h3 {
+  font-size: 23px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 0 0 14px;
+}
+
+.ibf-wwb p {
+  font-family: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--ibf-text);
+  margin: 0 0 18px;
+  padding: 0;
+  text-align: left;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.ibf-wwb p:last-child { margin-bottom: 0; }
+
+.ibf-wwb a {
+  color: var(--ibf-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: #9a9a9a;
+  transition: text-decoration-color 0.15s, color 0.15s;
+}
+
+.ibf-wwb a:hover { text-decoration-color: var(--ibf-ink); }
+
+.ibf-wwb a:focus-visible,
+.ibf-wwb select:focus-visible {
+  outline: 2px solid var(--ibf-ink);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.ibf-wwb a.ibf-ref {
+  font-size: inherit;
+  font-style: normal;
+  font-weight: inherit;
+  color: inherit;
+  text-decoration-color: #b5b5b5;
+  white-space: nowrap;
+}
+
+.ibf-wwb a.ibf-ref:hover {
+  color: var(--ibf-ink);
+  text-decoration-color: var(--ibf-ink);
+}
+
+.ibf-wwb .ibf-intro { margin: 0; }
+
+.ibf-wwb .ibf-jump {
+  margin-top: 0;
+  font-family: Manrope, system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ibf-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 12px;
+  text-align: center;
+}
+
+.ibf-wwb .ibf-jump a {
+  color: var(--ibf-text);
+  text-decoration-color: transparent;
+}
+
+.ibf-wwb .ibf-jump a:hover {
+  text-decoration-color: var(--ibf-ink);
+  color: var(--ibf-ink);
+}
+
+.ibf-wwb .ibf-mobile-toc { margin-top: 20px; }
+
+.ibf-wwb .ibf-mobile-toc label {
+  display: block;
+  font-family: Manrope, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ibf-muted);
+  margin: 0 0 6px;
+}
+
+.ibf-wwb .ibf-mobile-toc select {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  max-width: 420px;
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--ibf-ink);
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23333' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center;
+  border: 1px solid #c8c8c8;
+  border-radius: 6px;
+  padding: 11px 40px 11px 14px;
+  margin: 0;
+  height: auto;
+  box-shadow: none;
+}
+
+.ibf-wwb .ibf-section,
+.ibf-wwb .ibf-doctrine {
+  scroll-margin-top: var(--ibf-head-offset);
+}
+
+.ibf-wwb .ibf-doctrine { margin: 0 0 44px; }
+.ibf-wwb .ibf-doctrine:last-child { margin-bottom: 0; }
+
+.ibf-wwb hr.ibf-divider {
+  border: 0;
+  border-top: 1px solid var(--ibf-line);
+  height: 0;
+  margin: 80px 0;
+  background: none;
+}
+
+@media (min-width: 960px) {
+  .ibf-wwb .ibf-layout {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 720px);
+    column-gap: 72px;
+    justify-content: center;
+    align-items: start;
+  }
+
+  .ibf-wwb .ibf-side {
+    display: block;
+    position: sticky;
+    top: var(--ibf-head-offset);
+    align-self: start;
+    padding-top: 8px;
+  }
+
+  .ibf-wwb .ibf-side ul { list-style: none; margin: 0; padding: 0; }
+  .ibf-wwb .ibf-side li { margin: 0; padding: 0; list-style: none; }
+  .ibf-wwb .ibf-side li::before { display: none; content: none; }
+
+  .ibf-wwb .ibf-side a {
+    display: block;
+    padding: 4px 0 4px 12px;
+    border-left: 2px solid transparent;
+    font-family: Manrope, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.35;
+    font-weight: 600;
+    color: var(--ibf-muted);
+    text-decoration: none;
+  }
+
+  .ibf-wwb .ibf-side li.ibf-sub a {
+    padding-left: 26px;
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  .ibf-wwb .ibf-side li:not(.ibf-sub) + li:not(.ibf-sub),
+  .ibf-wwb .ibf-side li.ibf-sub + li:not(.ibf-sub) {
+    margin-top: 6px;
+  }
+
+  .ibf-wwb .ibf-side a:hover { color: var(--ibf-ink); }
+
+  .ibf-wwb .ibf-side a.is-active {
+    color: var(--ibf-ink);
+    font-weight: 700;
+    border-left-color: var(--ibf-ink);
+  }
+
+  .ibf-wwb .ibf-mobile-toc { display: none; }
+  .ibf-wwb .ibf-jump { display: none !important; }
+}
+
+@media (max-width: 959px) {
+  .ibf-wwb {
+    padding-left: var(--ibf-mobile-pad);
+    padding-right: var(--ibf-mobile-pad);
+    --ibf-head-offset: 96px;
+  }
+
+  .ibf-wwb { font-size: 18px; }
+  .ibf-wwb p { font-size: 18px; }
+  .ibf-wwb h1.ibf-title { font-size: 32px; }
+  .ibf-wwb h1.ibf-title::after { margin: 1rem auto 1.75rem; }
+  .ibf-wwb .ibf-jump { margin-bottom: 1.75rem; }
+  .ibf-wwb h2.ibf-h2 { font-size: 30px; margin-bottom: 24px; }
+  .ibf-wwb h3.ibf-h3 { font-size: 22px; }
+  .ibf-wwb .ibf-intro { margin-bottom: 40px; }
+  .ibf-wwb .ibf-doctrine { margin-bottom: 38px; }
+  .ibf-wwb hr.ibf-divider { margin: 60px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ibf-wwb a { transition: none; }
+}

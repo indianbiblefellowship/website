@@ -968,14 +968,24 @@ fieldset.field {
     border-bottom: 1px solid #eadfce;
   }
 
-  .invite-month { grid-area: month; }
+  .invite-month {
+    grid-area: month;
+    justify-self: center;
+    text-align: center;
+    padding-left: 0.18em;
+  }
   .invite-day {
     grid-area: day;
+    justify-self: center;
+    text-align: center;
     margin-top: 2px;
     font-size: 3.4rem;
   }
   .invite-year {
     grid-area: year;
+    justify-self: center;
+    text-align: center;
+    padding-left: 0.12em;
     margin-top: 2px;
   }
   .invite-when {
@@ -985,6 +995,7 @@ fieldset.field {
     padding: 0;
     width: auto;
     border-top: 0;
+    font-size: clamp(1.15rem, 4.8vw, 1.3rem);
     text-align: right;
     justify-self: end;
   }

@@ -935,7 +935,23 @@ fieldset.field {
     grid-template-columns: 1fr;
   }
 
+  .invite-body {
+    display: contents;
+  }
+
+  .invite-eyebrow {
+    order: 1;
+    padding: 24px 22px 0;
+  }
+
+  .invite-body h2 {
+    order: 2;
+    margin: 6px 0 0;
+    padding: 0 22px 20px;
+  }
+
   .invite-date {
+    order: 3;
     display: grid;
     grid-template-columns: auto 1fr;
     grid-template-areas:
@@ -948,6 +964,7 @@ fieldset.field {
     padding: 18px 22px;
     text-align: left;
     border-right: 0;
+    border-top: 1px solid #eadfce;
     border-bottom: 1px solid #eadfce;
   }
 
@@ -972,8 +989,9 @@ fieldset.field {
     justify-self: end;
   }
 
-  .invite-body {
-    padding: 24px 22px 28px;
+  .invite-copy {
+    order: 4;
+    padding: 22px 22px 0;
   }
 
   .invite-copy p {
@@ -981,7 +999,10 @@ fieldset.field {
   }
 
   .invite-actions {
+    order: 5;
     gap: 14px 18px;
+    margin-top: 0;
+    padding: 22px 22px 28px;
   }
 
   .fellowships-page {

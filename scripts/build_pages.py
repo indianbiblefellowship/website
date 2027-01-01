@@ -240,11 +240,11 @@ EVENTS_BODY = """    <section class="events-page">
       <header class="page-hero">
         <h1>Annual Events</h1>
       </header>
-      <article class="event-card tone-light" data-date="2026-12-31">
+      <article class="event-card tone-light" data-date="2027-12-31">
         <img src="/assets/events/new-years-eve.webp" alt="New Year’s Eve Service" width="1536" height="1024">
         <div class="overlay">
           <h2>New Year’s Eve Service</h2>
-          <p>December 31, 2026, 10:00 PM</p>
+          <p>December 31, 2027, 10:00 PM</p>
         </div>
       </article>
       <article class="event-card tone-light" data-date="2027-03-26">

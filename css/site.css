@@ -1092,3 +1092,7 @@ fieldset.field {
     transition: none;
   }
 }
+
+.event-card[data-date="2027-06-19"] .overlay {
+  background: radial-gradient(ellipse 72% 38% at 50% 49%, rgba(8, 35, 55, 0.4) 0%, rgba(8, 35, 55, 0.35) 48%, rgba(8, 35, 55, 0.17) 76%, rgba(8, 35, 55, 0) 100%);
+}

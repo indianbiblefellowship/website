@@ -1096,3 +1096,100 @@ fieldset.field {
 .event-card[data-date="2027-06-19"] .overlay {
   background: radial-gradient(ellipse 72% 38% at 50% 49%, rgba(8, 35, 55, 0.4) 0%, rgba(8, 35, 55, 0.35) 48%, rgba(8, 35, 55, 0.17) 76%, rgba(8, 35, 55, 0) 100%);
 }
+
+.event-card[data-date="2027-09-05"] {
+  --wilds-gap: 4px;
+  --wilds-right: min(36.9%, 560px);
+  --wilds-mid: 54.58%;
+  --wilds-mobile: 192px;
+}
+
+.event-card[data-date="2027-09-05"] .wilds-collage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.event-card[data-date="2027-09-05"] .wilds-collage img {
+  position: absolute;
+  min-height: 0;
+  object-fit: cover;
+}
+
+.event-card[data-date="2027-09-05"] .wilds-collage .wilds-mountains {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-position: 50% 50%;
+}
+
+.event-card[data-date="2027-09-05"] .wilds-collage .wilds-swing {
+  top: 0;
+  left: calc(100% - var(--wilds-right));
+  width: var(--wilds-right);
+  height: calc(var(--wilds-mid) + var(--wilds-gap));
+  border: 0 solid #fff;
+  border-left-width: var(--wilds-gap);
+  border-bottom-width: var(--wilds-gap);
+  object-position: 50% 95%;
+}
+
+.event-card[data-date="2027-09-05"] .wilds-collage .wilds-rafting {
+  top: calc(var(--wilds-mid) + var(--wilds-gap));
+  left: calc(100% - var(--wilds-right));
+  width: var(--wilds-right);
+  height: calc(100% - var(--wilds-mid) - var(--wilds-gap));
+  border: 0 solid #fff;
+  border-left-width: var(--wilds-gap);
+  object-position: 50% 0%;
+}
+
+@media (min-width: 561px) and (max-width: 1099px) {
+  .event-card[data-date="2027-09-05"] {
+    --wilds-gap: 3px;
+  }
+}
+
+@media (max-width: 560px) {
+  .event-card[data-date="2027-09-05"] {
+    --wilds-gap: 2px;
+  }
+
+  .event-card[data-date="2027-09-05"] .wilds-collage .wilds-swing {
+    top: var(--wilds-mobile);
+    left: 0;
+    width: 50%;
+    height: calc(100% - var(--wilds-mobile));
+    border-left-width: 0;
+    border-bottom-width: 0;
+    border-top-width: var(--wilds-gap);
+    object-position: 50% 80%;
+  }
+
+  .event-card[data-date="2027-09-05"] .wilds-collage .wilds-rafting {
+    top: var(--wilds-mobile);
+    left: 50%;
+    width: 50%;
+    height: calc(100% - var(--wilds-mobile));
+    border-top-width: var(--wilds-gap);
+    border-left-width: var(--wilds-gap);
+    object-position: 50% 18%;
+  }
+}
+
+@media (min-width: 451px) and (max-width: 560px) {
+  .event-card[data-date="2027-09-05"] {
+    --wilds-height: calc(280px + (100vw - 450px) * 0.36);
+    --wilds-mobile: calc(192px + (100vw - 450px) * 0.05);
+    min-height: var(--wilds-height);
+  }
+
+  .event-card[data-date="2027-09-05"] .overlay {
+    padding-bottom: calc(24px + (100vw - 450px) * 0.31);
+  }
+}
+
+.event-card[data-date="2027-09-05"] .overlay {
+  background: radial-gradient(ellipse 72% 38% at 50% 49%, rgba(12, 32, 30, 0.48) 0%, rgba(12, 32, 30, 0.42) 48%, rgba(12, 32, 30, 0.21) 76%, rgba(12, 32, 30, 0) 100%);
+}

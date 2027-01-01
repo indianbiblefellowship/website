@@ -262,7 +262,11 @@ EVENTS_BODY = """    <section class="events-page">
         </div>
       </article>
       <article class="event-card tone-light" data-date="2027-09-05">
-        <img src="/assets/events/wilds.webp" alt="Weekend Family Camp at WILDS" width="2000" height="1498">
+        <div class="wilds-collage" role="img" aria-label="Weekend Family Camp at WILDS">
+          <img class="wilds-mountains" src="/assets/events/wilds-mountains.webp" alt="" width="2000" height="1498">
+          <img class="wilds-swing" src="/assets/events/wilds-swing.webp" alt="" width="1800" height="1200">
+          <img class="wilds-rafting" src="/assets/events/wilds-rafting.webp" alt="" width="1600" height="1067">
+        </div>
         <div class="overlay">
           <h2>Weekend Family Camp @ WILDS</h2>
           <p>September 3-5, 2027</p>
